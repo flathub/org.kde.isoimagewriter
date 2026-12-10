@@ -19,8 +19,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/isoimagewriter-26.08.3.tar.xz",
-                    "sha256": "768fba424780a321590c93d599048579cfa4a23f5c01313b31116512ece7d46c",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/isoimagewriter-26.12.0.tar.xz",
+                    "sha256": "af0de809e268a03d8127f0f84490caa3ec832c30d2fa7a11940cc12a8cf3e329",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
